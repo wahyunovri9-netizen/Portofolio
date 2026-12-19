@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Wahyu Novri, S.T. | Portfolio</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            --g: #254f36;
+            --y: #ffb600;
+            margin: 0;
+            color: #202720;
+            font-family: 'Manrope', sans-serif;
+        }
+
+        .wrap {
+            width: min(1120px, 90%);
+            margin: auto;
+        }
+
+        header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: var(--g);
+            color: white;
+            border-radius: 50px;
+            padding: 12px 24px;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        nav {
+            display: flex;
+            gap: 34px;
+        }
+
+        nav a:hover,
+        em {
+            color: var(--y);
+        }
+
+        em {
+            font-style: normal;
+        }
+
+        h1 {
+            font-size: clamp(36px, 4.55vw, 61px);
+            line-height: 1.16;
+            letter-spacing: -0.05em;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            background: var(--g);
+            color: white;
+            padding: 14px 24px;
+            border-radius: 50px;
+            font-weight: 700;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="wrap">
+        <a href="#beranda" class="brand">
+            <b>W</b> Wahyu.
+        </a>
+
+        <nav>
+            <a href="#beranda">Beranda</a>
+            <a href="#keahlian">Keahlian</a>
+            <a href="#profil">Profil</a>
+            <a href="#pengalaman">Pengalaman</a>
+        </nav>
+
+        <a href="#kontak">Kontak ↗</a>
+    </header>
+
+    <!-- Hero Section -->
+    <main>
+        <section class="wrap" id="beranda">
+
+            <div class="intro">
+                <span class="hello">Halo!</span>
+
+                <h1>
+                    Saya <em>Wahyu Novri</em>,<br>
+                    Spesialis Estimasi &amp;<br>
+                    Administrasi Teknik
+                </h1>
+
+                <p>
+                    Saya membantu tim proyek menghitung
+                    volume pekerjaan, memeriksa dokumen
+                    vendor, dan menyiapkan tagihan di
+                    Padang, Sumatera Barat.
+                </p>
+
+                <div class="actions">
+                    <a class="btn" href="#pengalaman">
+                        Pengalaman ↗
+                    </a>
+
+                    <a class="btn outline"
+                       href="cv.pdf"
+                       download>
+                        Unduh CV ↓
+                    </a>
+                </div>
+            </div>
+
+            <div class="portrait">
+                <img src="foto.png" alt="Wahyu Novri">
+
+                <span class="tag">
+                    Administrasi Teknik
+                </span>
+
+                <span class="tag alt">
+                    ✦ Estimator
+                </span>
+            </div>
+
+        </section>
+    </main>
+
+</body>
+</html>
